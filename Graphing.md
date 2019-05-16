@@ -9,4 +9,4 @@ Below are the necessary steps to import and graph data with our app.
 
 4. Your graphed data will now appear in the visual output section in the top right corner
 
-![Successful execution of data upload and graph](scatterplot example.png)
+![Successful execution of data upload and graph](https://github.com/PaigeEmanuelle/hcinnovate/blob/master/scatterplot%20example.png)
