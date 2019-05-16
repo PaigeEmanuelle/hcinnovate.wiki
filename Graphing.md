@@ -8,3 +8,5 @@ Below are the necessary steps to import and graph data with our app.
 3. Insert the data blocks into the "Create Scatterplot" block at their respective positions(X and Y coordinates)
 
 4. Your graphed data will now appear in the visual output section in the top right corner
+
+![Successful execution of data upload and graph](scatterplot example.png)
