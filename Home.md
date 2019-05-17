@@ -12,3 +12,4 @@ For information on any of these standard Blockly blocks go to the [Blockly Wiki]
 * Lists
 * Color
 
+See our graphing wiki in the right-hand menu to learn how to graph a scatterplot.
